@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "uu": "UU 22 Tahun 2009",
+    "pasal": "Pasal 1 angka 1",
+    "kategori": "definisi_umum",
+    "keterangan_singkat": "Definisi lalu lintas dan angkutan jalan.",
+    "isi_singkat": "Lalu lintas dan angkutan jalan adalah satu kesatuan sistem yang mencakup kendaraan, pengemudi, pengguna jalan, dan prasarana.",
+    "keyword": ["definisi", "lalu lintas", "angkutan jalan", "sistem"]
+  },
+  {
+    "id": 2,
+    "uu": "UU 22 Tahun 2009",
+    "pasal": "Pasal 106 ayat (1)",
+    "kategori": "kewajiban_pengemudi",
+    "keterangan_singkat": "Kewajiban pengemudi saat mengemudikan kendaraan.",
+    "isi_singkat": "Setiap orang yang mengemudikan kendaraan wajib mengemudikan dengan wajar dan penuh konsentrasi.",
+    "keyword": ["pengemudi", "wajib", "konsentrasi", "mengemudi dengan wajar"]
+  },
+  {
+    "id": 3,
+    "uu": "UU 22 Tahun 2009",
+    "pasal": "Pasal 287 ayat (1)",
+    "kategori": "sanksi_kecepatan",
+    "keterangan_singkat": "Sanksi pelanggaran batas kecepatan.",
+    "isi_singkat": "Pengemudi yang melanggar batas kecepatan dapat dipidana denda atau pidana kurungan sesuai ketentuan.",
+    "keyword": ["batas kecepatan", "pelanggaran", "sanksi", "denda"]
+  }
+]
